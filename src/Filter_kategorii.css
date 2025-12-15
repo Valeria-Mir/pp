@@ -1,0 +1,93 @@
+/* Filter_kategorii.css */
+form {
+    text-align: center;
+    margin: 30px 0;
+}
+
+#radiator_kategoria {
+    padding: 12px 24px;
+    font-size: 16px;
+    border: 2px solid #AACAFF;
+    border-radius: 8px;
+    background: white;
+    color: #044278;
+    cursor: pointer;
+    min-width: 300px;
+    max-width: 400px;
+    width: 100%;
+}
+
+#radiator_kategoria:focus {
+    outline: none;
+    border-color: #044278;
+    box-shadow: 0 0 0 2px rgba(4, 66, 120, 0.2);
+}
+
+/* Сетка товаров - делаем как в CategoriesGrid */
+.radiator_aluminii {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+@media (max-width: 1200px) {
+    .radiator_aluminii {
+        grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+        gap: 25px;
+        padding: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .radiator_aluminii {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 20px;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .radiator_aluminii {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    #radiator_kategoria {
+        min-width: 250px;
+        font-size: 14px;
+        padding: 10px 16px;
+    }
+}
+
+
+
+
+/* Filter_kategorii.css или App.css */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Фиксировано 2 колонки */
+    gap: 30px;
+    padding: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr); /* Всегда 2 колонки */
+        gap: 20px;
+        padding: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .products-grid {
+        grid-template-columns: 1fr; /* На мобильных 1 колонка */
+        gap: 15px;
+        padding: 20px;
+    }
+}
